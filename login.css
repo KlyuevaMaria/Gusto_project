@@ -1,13 +1,13 @@
 @font-face {
     font-family: "MonteCarlo";
     src: local("MonteCarlo"),
-        url("../fonts/MonteCarlo/MonteCarlo-Regular.ttf");
+        url(" fonts/MonteCarlo/MonteCarlo-Regular.ttf");
 }
 
 @font-face {
     font-family: "Montserrat";
     src: local("Montserrat"),
-        url("../fonts/Montserrat/Montserrat-VariableFont_wght.ttf");
+        url(" fonts/Montserrat/Montserrat-VariableFont_wght.ttf");
 }
 
 body {
